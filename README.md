@@ -8,7 +8,7 @@
 
 Debian, Ubuntu and macOS virtual machines, local MLX models, Kubernetes, FluxVM and Kairon, in one native app for Apple silicon.
 
-[Website](https://zyvorai.github.io/velora/) · [Download v0.6.1](https://github.com/zyvorai/velora/releases/tag/v0.6.1) · [Tutorials](docs/tutorials/README.md) · [Docs](docs/)
+[Website](https://zyvorai.github.io/velora/) · [Download v0.7.0](https://github.com/zyvorai/velora/releases/tag/v0.7.0) · [Tutorials](docs/tutorials/README.md) · [Docs](docs/)
 
 </div>
 
@@ -16,9 +16,9 @@ Debian, Ubuntu and macOS virtual machines, local MLX models, Kubernetes, FluxVM 
 
 | | |
 | --- | --- |
-| **[Velora-0.6.1.dmg](https://github.com/zyvorai/velora/releases/download/v0.6.1/Velora-0.6.1.dmg)** | Drag Velora to Applications. Signed with our Developer ID and notarized by Apple. |
-| Release page | [v0.6.1](https://github.com/zyvorai/velora/releases/tag/v0.6.1) · [`.sha256`](https://github.com/zyvorai/velora/releases/download/v0.6.1/Velora-0.6.1.dmg.sha256) |
-| SHA-256 | `d5792f404a0cdae39bbf04f8ad02a022da4315a21d84636ec21c860d7171e816` |
+| **[Velora-0.7.0.dmg](https://github.com/zyvorai/velora/releases/download/v0.7.0/Velora-0.7.0.dmg)** | Drag Velora to Applications. Ad-hoc signed, not notarized: right-click the app and choose Open the first time. |
+| Release page | [v0.7.0](https://github.com/zyvorai/velora/releases/tag/v0.7.0) · [`.sha256`](https://github.com/zyvorai/velora/releases/download/v0.7.0/Velora-0.7.0.dmg.sha256) |
+| SHA-256 | `4c7d25f3bb192e8c353772203775fe36e9dc7a3ed77d872df92a890b39fe82bb` |
 
 The app runs without a key. For a free 30-day trial key, email **sales@zyvor.dev**. Requires macOS 26 or later on Apple silicon.
 
@@ -31,7 +31,7 @@ brew install --cask zyvorai/tap/velora
 Verify a download:
 
 ```bash
-cd ~/Downloads && shasum -a 256 -c Velora-0.6.1.dmg.sha256
+cd ~/Downloads && shasum -a 256 -c Velora-0.7.0.dmg.sha256
 ```
 
 ## Screenshots

@@ -21,17 +21,17 @@ Production business use needs **Velora Pro** (INR 7,299 incl. GST in India, abou
 
 | File | What it does |
 | --- | --- |
-| [Velora-0.6.1.dmg](https://github.com/zyvorai/velora/releases/download/v0.6.1/Velora-0.6.1.dmg) ([.sha256](https://github.com/zyvorai/velora/releases/download/v0.6.1/Velora-0.6.1.dmg.sha256)) | Disk image: drag Velora to Applications |
+| [Velora-0.7.0.dmg](https://github.com/zyvorai/velora/releases/download/v0.7.0/Velora-0.7.0.dmg) ([.sha256](https://github.com/zyvorai/velora/releases/download/v0.7.0/Velora-0.7.0.dmg.sha256)) | Disk image: drag Velora to Applications |
 
-Every version is on the [Releases](https://github.com/zyvorai/velora/releases) page. Release 0.6.1 ships the DMG only (a signed installer package is not offered yet).
+Every version is on the [Releases](https://github.com/zyvorai/velora/releases) page. Release 0.7.0 also ships an unsigned installer package (.pkg); the DMG is the recommended download.
 
 1. Download the `.dmg` and its `.sha256`.
 2. Optional: verify it.
    ```bash
-   cd ~/Downloads && shasum -a 256 -c Velora-0.6.1.dmg.sha256
+   cd ~/Downloads && shasum -a 256 -c Velora-0.7.0.dmg.sha256
    ```
 3. Open the DMG and drag **Velora** to **Applications**.
-4. **First launch.** Velora 0.6.1 is Developer ID signed and notarized by Apple. macOS shows its standard first-open confirmation for apps downloaded from the internet; choose **Open**. Earlier builds (before 0.6.1) were ad-hoc signed and not notarized and needed a Gatekeeper override.
+4. **First launch.** Velora 0.7.0 is ad-hoc signed and not notarized, so macOS blocks the first open: right-click Velora in Applications, choose **Open**, then confirm. (Velora 0.6.1 was Developer ID signed and notarized.)
 
 ## Try it (5 minutes)
 

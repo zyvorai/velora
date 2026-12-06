@@ -43,7 +43,7 @@ real EXO sharding, and a notarized build (the release workflow notarizes once De
 - macOS guest install and boot (`VZMacOSInstaller` path is implemented but unrun; ≈17 GB download).
 - Drag-and-drop of `.ipsw`/`.iso` onto the window.
 - Linux/QEMU GPU acceleration (`virtio-vga-gl`) and KVM on real hardware.
-- Notarization: Velora 0.6.1 is Developer ID signed and notarized by Apple; macOS shows its standard first-open confirmation for apps downloaded from the internet. Builds before 0.6.1 were not notarized and needed a Gatekeeper override.
+- Notarization: Velora 0.7.0 is ad-hoc signed and not notarized (the build Mac has no Developer ID), so macOS blocks the first open until you right-click and choose Open. Velora 0.6.1 was Developer ID signed and notarized.
 
 ## Licensing note
 
