@@ -16,9 +16,9 @@ Debian, Ubuntu and macOS virtual machines, local MLX models, Kubernetes, FluxVM 
 
 | | |
 | --- | --- |
-| **[Velora-0.7.0.dmg](https://github.com/zyvorai/velora/releases/download/v0.7.0/Velora-0.7.0.dmg)** | Drag Velora to Applications. Ad-hoc signed, not notarized: right-click the app and choose Open the first time. |
+| **[Velora-0.7.0.dmg](https://github.com/zyvorai/velora/releases/download/v0.7.0/Velora-0.7.0.dmg)** | Drag Velora to Applications. Signed with our Developer ID and notarized by Apple. |
 | Release page | [v0.7.0](https://github.com/zyvorai/velora/releases/tag/v0.7.0) · [`.sha256`](https://github.com/zyvorai/velora/releases/download/v0.7.0/Velora-0.7.0.dmg.sha256) |
-| SHA-256 | `4c7d25f3bb192e8c353772203775fe36e9dc7a3ed77d872df92a890b39fe82bb` |
+| SHA-256 | `0f59a95e271927b72a2e3428cdb76fe7eb0350b6fd72f704312e99dde5905ac8` |
 
 The app runs without a key. For a free 30-day trial key, email **sales@zyvor.dev**. Requires macOS 26 or later on Apple silicon.
 
