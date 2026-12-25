@@ -1,10 +1,12 @@
 # Licensing in plain words
 
+> **Free, with no order** ([Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes for your own internal operations, production included. Where this page says a paid order or licence is needed, it means use beyond these grants.
+
 *This page is guidance. [LICENSE-APP.txt](LICENSE-APP.txt) is the licence and controls if the two differ. It is not legal advice.*
 
 The Velora app is licensed under the **Business Source License 1.1** (BSL); the text is in [LICENSE-APP.txt](LICENSE-APP.txt). This
 repository publishes the app as downloadable builds, with the website and documentation, not as source code. The app is **free to
-use** in the ways below. Using it in production for a business needs a commercial licence from Zyvor AI Labs. The BSL says each
+use** in the ways below. Using it in production for a business needs a commercial licence beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md) from Zyvor AI Labs. The BSL says each
 version becomes available under Apache-2.0 four years after it is first published.
 
 ## Free

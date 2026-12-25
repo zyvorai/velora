@@ -220,7 +220,7 @@ Each tutorial is written to be followed literally on an Apple silicon Mac. It en
   - learning, teaching and research
   - development and testing, including inside a company
   - labs and evaluation
-- Production business use needs a commercial licence from Zyvor AI Labs.
+- Production business use needs a commercial licence beyond the free grants of the [Free Use Addendum](https://github.com/zyvorai/velora/blob/main/FREE-USE-ADDENDUM.md) from Zyvor AI Labs.
 - Each version becomes available under Apache-2.0 four years after its first publication.
 - [LICENSING.md](LICENSING.md) explains this in plain words.
 
