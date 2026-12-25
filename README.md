@@ -46,14 +46,6 @@ The app runs without a key. You need an Apple silicon Mac (M1 or newer; Intel Ma
 | **FluxVM and Kairon** | FluxVM images, snapshots and clones from the app; Kairon registers this Mac as a Kubernetes Node. |
 | **Fleet** | A card per Mac with memory, heat, disk, Thunderbolt links and RDMA. |
 
-## Trial and licence
-
-- The app is under the [Zyvor Production Licence v2.0](LICENSE) with the [Free Use Addendum](FREE-USE-ADDENDUM.md). Releases already published keep the terms they were published with.
-- A free 30-day trial key is available from sales@zyvor.dev. No data is lost when it ends; after the trial, up to 3 devices are free for your own internal operations, production included, under the [Free Use Addendum](FREE-USE-ADDENDUM.md); any other continued use needs a commercial license beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md).
-- Production business use needs **Velora Pro: INR 7,299 per Mac per year incl. 18% GST in India (about US$74 excl. tax outside India)**. [Buy Velora Pro](https://zyvor.dev/buy#velora) (or the [payment page](https://rzp.io/rzp/cjooj55V)); start with the free 30-day trial above. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: contact sales@zyvor.dev. Fleet and Enterprise: sales@zyvor.dev.
-- macOS guests are licensed by Apple, not by Velora: [MACOS-LICENSING.md](MACOS-LICENSING.md).
-- This website and documentation are Copyright 2026 Zyvor AI Labs, all rights reserved ([LICENSE](LICENSE)).
-
 ## Documentation
 
 | Topic | Pages |
@@ -66,8 +58,14 @@ Report a problem: [open an issue](https://github.com/zyvorai/velora/issues/new?t
 
 The Velora source code is private.
 
-## License
+## Licence
 
-Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-**Free, with no order** ([Velora Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
+
+The app runs without a key; for a 30-day trial key write to sales@zyvor.dev. No data is lost when it ends. macOS guests are licensed by Apple, not by Velora: [MACOS-LICENSING.md](MACOS-LICENSING.md). This website and documentation are Copyright 2026 Zyvor AI Labs, all rights reserved ([LICENSE](LICENSE)).
