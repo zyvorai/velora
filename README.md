@@ -2,6 +2,8 @@
 
 <img src="docs/assets/hero.svg" width="100%" alt="Velora: VMs and models on your Mac. Debian, Ubuntu, macOS, MLX and Kubernetes.">
 
+<p align="center"><b>Your Mac as a small lab: Linux and macOS guests, local models and Kubernetes in one app.</b></p>
+
 [![Release](https://img.shields.io/github/v/release/zyvorai/velora?label=release&color=0071e3)](https://github.com/zyvorai/velora/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
@@ -36,15 +38,58 @@ The app runs without a key. You need an Apple silicon Mac (M1 or newer; Intel Ma
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **Machines** | Boot Debian, Ubuntu or macOS in one click on Apple's Virtualization framework. Snapshots and restore, clones with a fresh identity, suspend and resume, shared folders, Rosetta, port forwards on `127.0.0.1`. |
-| **Console and Command** | A live serial console, a command box with exit codes, and file upload and download, through a small guest agent on virtio-vsock. |
-| **Models and endpoints** | MLX models on your GPU behind an OpenAI-compatible gateway with keys, versions and rollback. Nothing leaves your Mac. |
-| **LoRA fine-tuning** | Checkpoint, pause, resume and yield to inference. |
-| **Kubernetes** | k3s clusters of Velora Ubuntu VMs. Verified for a single node; multi-node join is not verified. |
-| **FluxVM and Kairon** | FluxVM images, snapshots and clones from the app; Kairon registers this Mac as a Kubernetes Node. |
-| **Fleet** | A card per Mac with memory, heat, disk, Thunderbolt links and RDMA. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Machines**<br>
+Boot Debian, Ubuntu or macOS in one click on Apple's Virtualization framework. Snapshots and restore, clones with a fresh identity, suspend and resume, shared folders, Rosetta, port forwards on `127.0.0.1`.
+
+</td>
+<td width="50%" valign="top">
+
+**Console and Command**<br>
+A live serial console, a command box with exit codes, and file upload and download, through a small guest agent on virtio-vsock.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Models and endpoints**<br>
+MLX models on your GPU behind an OpenAI-compatible gateway with keys, versions and rollback. Nothing leaves your Mac.
+
+</td>
+<td width="50%" valign="top">
+
+**LoRA fine-tuning**<br>
+Checkpoint, pause, resume and yield to inference.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Kubernetes**<br>
+k3s clusters of Velora Ubuntu VMs. Verified for a single node; multi-node join is not verified.
+
+</td>
+<td width="50%" valign="top">
+
+**FluxVM and Kairon**<br>
+FluxVM images, snapshots and clones from the app; Kairon registers this Mac as a Kubernetes Node.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**Fleet**<br>
+A card per Mac with memory, heat, disk, Thunderbolt links and RDMA.
+
+</td>
+</tr>
+</table>
 
 ## Documentation
 
