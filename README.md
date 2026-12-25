@@ -1,66 +1,53 @@
 <div align="center">
 
-<img src="site/social/og.png" alt="Velora: VMs, models and clusters on your Mac. The app window shows demo data." width="840">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/social/velora-banner-dark.png">
+  <img src="docs/social/velora-banner-light.png" width="840" alt="Velora: VMs and models on your Mac. Debian, Ubuntu, macOS, MLX and Kubernetes.">
+</picture>
 
-# Velora
+[![Release](https://img.shields.io/github/v/release/zyvorai/velora?label=release&color=0071e3)](https://github.com/zyvorai/velora/releases)
+[![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
-**VMs, models and clusters on your Mac.**
-
-Debian, Ubuntu and macOS virtual machines, local MLX models, Kubernetes, FluxVM and Kairon, in one native app for Apple silicon.
-
-[Website](https://zyvorai.github.io/velora/) · [Download v0.7.0](https://github.com/zyvorai/velora/releases/tag/v0.7.0) · [Tutorials](docs/tutorials/README.md) · [Docs](docs/)
+[Quickstart](#quickstart) &nbsp;·&nbsp; [Website](https://zyvorai.github.io/velora/) &nbsp;·&nbsp; [Tutorials](docs/tutorials/README.md) &nbsp;·&nbsp; [Licensing](LICENSING.md)
 
 </div>
 
-## Download the 30-day trial
+Debian, Ubuntu and macOS virtual machines, local MLX models, Kubernetes, FluxVM and Kairon, in one native app for Apple silicon.
 
-| | |
-| --- | --- |
-| **[Velora-0.7.0.dmg](https://github.com/zyvorai/velora/releases/download/v0.7.0/Velora-0.7.0.dmg)** | Drag Velora to Applications. Signed with our Developer ID and notarized by Apple. |
-| Release page | [v0.7.0](https://github.com/zyvorai/velora/releases/tag/v0.7.0) · [`.sha256`](https://github.com/zyvorai/velora/releases/download/v0.7.0/Velora-0.7.0.dmg.sha256) |
-| SHA-256 | `0f59a95e271927b72a2e3428cdb76fe7eb0350b6fd72f704312e99dde5905ac8` |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/ux/app-dark-home.png">
+  <img src="docs/ux/app-light-home.png" alt="The Velora home pane: memory, gateway and a setup checklist (demo data)." width="100%">
+</picture>
 
-The app runs without a key. For a free 30-day trial key, email **sales@zyvor.dev**. Requires macOS 26 or later on Apple silicon.
+*Demo data. Light and dark captures of the panes are in [`docs/ux/`](docs/ux/).*
 
-Or install with Homebrew:
+<a id="download-the-30-day-trial"></a>
+
+## Quickstart
 
 ```bash
 brew install --cask zyvorai/tap/velora
 ```
 
-Verify a download:
+Or download the DMG and its `.sha256` from the [latest release](https://github.com/zyvorai/velora/releases/latest), verify it and drag Velora to Applications. It is signed with our Developer ID and notarized by Apple.
 
 ```bash
-cd ~/Downloads && shasum -a 256 -c Velora-0.7.0.dmg.sha256
+cd ~/Downloads && shasum -a 256 -c Velora-*.dmg.sha256
 ```
 
-## Screenshots
+The app runs without a key. You need an Apple silicon Mac (M1 or newer; Intel Macs are not supported) on macOS 26 or later, with about 10 GB free disk for a Linux guest and about 17 GB more for a macOS guest. See the [install guide](docs/INSTALL.md).
 
-Demo data.
+## What you get
 
-| | |
-| --- | --- |
-| ![Home: memory, gateway and a setup checklist](docs/ux/app-dark-home.png) | ![A running Debian 13 machine](docs/ux/app-dark-debian.png) |
-| ![Console & Command in a Debian 13 guest, over vsock](docs/ux/app-dark-console.png) | ![Models: MLX runtime and catalog](docs/ux/app-dark-models.png) |
-| ![Fleet: a card per Mac](docs/ux/app-dark-fleet.png) | ![Kairon: this Mac as a Kubernetes Node](docs/ux/app-dark-kairon.png) |
-
-Light and dark captures of every pane are in [`docs/ux/`](docs/ux/).
-
-## Features
-
-- **Machines:** boot Debian, Ubuntu or macOS in one click on Apple's Virtualization framework. Snapshots and restore, clones with a fresh identity, suspend and resume, shared folders, Rosetta, port forwards on `127.0.0.1`.
-- **Console & Command:** a live serial console, a command box with exit codes, and file upload and download, through a small guest agent on virtio-vsock.
-- **Models and endpoints:** MLX models on your GPU behind an OpenAI-compatible gateway with keys, versions and rollback. Nothing leaves your Mac.
-- **LoRA fine-tuning:** checkpoint, pause, resume and yield to inference.
-- **Kubernetes:** k3s clusters of Velora Ubuntu VMs. Verified for a single node; multi-node join is not verified.
-- **FluxVM and Kairon:** FluxVM images, snapshots and clones from the app; Kairon registers this Mac as a Kubernetes Node.
-- **Fleet:** a card per Mac with memory, heat, disk, Thunderbolt links and RDMA.
-
-## Requirements
-
-- Apple silicon Mac (M1 or newer). Intel Macs are not supported.
-- macOS 26 or later.
-- About 10 GB free disk for a Linux guest, about 17 GB more for a macOS guest.
+| Feature | What it does |
+|---|---|
+| **Machines** | Boot Debian, Ubuntu or macOS in one click on Apple's Virtualization framework. Snapshots and restore, clones with a fresh identity, suspend and resume, shared folders, Rosetta, port forwards on `127.0.0.1`. |
+| **Console and Command** | A live serial console, a command box with exit codes, and file upload and download, through a small guest agent on virtio-vsock. |
+| **Models and endpoints** | MLX models on your GPU behind an OpenAI-compatible gateway with keys, versions and rollback. Nothing leaves your Mac. |
+| **LoRA fine-tuning** | Checkpoint, pause, resume and yield to inference. |
+| **Kubernetes** | k3s clusters of Velora Ubuntu VMs. Verified for a single node; multi-node join is not verified. |
+| **FluxVM and Kairon** | FluxVM images, snapshots and clones from the app; Kairon registers this Mac as a Kubernetes Node. |
+| **Fleet** | A card per Mac with memory, heat, disk, Thunderbolt links and RDMA. |
 
 ## Trial and licence
 
@@ -70,9 +57,13 @@ Light and dark captures of every pane are in [`docs/ux/`](docs/ux/).
 - macOS guests are licensed by Apple, not by Velora: [MACOS-LICENSING.md](MACOS-LICENSING.md).
 - This website and documentation are Copyright 2026 Zyvor AI Labs, all rights reserved ([LICENSE](LICENSE)).
 
-## Docs
+## Documentation
 
-[Install guide](docs/INSTALL.md) · [Tutorials](docs/tutorials/README.md) · [How it works](docs/how-it-works.md) · [FluxVM](docs/fluxvm.md) · [Kairon](docs/kairon.md) · [Kubernetes](docs/kubernetes.md) · [What is verified](docs/RELEASE.md) · [Client overview (PDF)](docs/Velora-Client-Overview.pdf) · [Security](SECURITY.md)
+| Topic | Pages |
+|---|---|
+| Start | [Install guide](docs/INSTALL.md) · [Tutorials](docs/tutorials/README.md) · [How it works](docs/how-it-works.md) |
+| Integrations | [FluxVM](docs/fluxvm.md) · [Kairon](docs/kairon.md) · [Kubernetes](docs/kubernetes.md) |
+| Background | [What is verified](docs/RELEASE.md) · [Client overview (PDF)](docs/Velora-Client-Overview.pdf) · [Security](SECURITY.md) |
 
 Report a problem: [open an issue](https://github.com/zyvorai/velora/issues/new?template=bug_report.md) with your Mac model, macOS version and Velora version.
 
