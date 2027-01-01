@@ -211,7 +211,7 @@ Each tutorial is written to be followed literally on an Apple silicon Mac. It en
 | --- | --- |
 | The app | Business Source License 1.1 ([LICENSE-APP.txt](LICENSE-APP.txt)) |
 | macOS guests | Apple's licence, not Velora's ([MACOS-LICENSING.md](MACOS-LICENSING.md)) |
-| This website and documentation | Copyright 2026 Zyvor AI Labs, all rights reserved ([LICENSE](LICENSE)) |
+| This website and documentation | Copyright 2027 Zyvor AI Labs, all rights reserved ([LICENSE](LICENSE)) |
 
 **The app's licence in brief:**
 

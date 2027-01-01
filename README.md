@@ -113,4 +113,4 @@ Covered by the [Zyvor Production Licence v2.0](LICENSE) with the
 [Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
 Earlier releases keep the licence they shipped with.
 
-The app runs without a key; for a 30-day trial key write to sales@zyvor.dev. No data is lost when it ends. macOS guests are licensed by Apple, not by Velora: [MACOS-LICENSING.md](MACOS-LICENSING.md). This website and documentation are Copyright 2026 Zyvor AI Labs, all rights reserved ([LICENSE](LICENSE)).
+The app runs without a key; for a 30-day trial key write to sales@zyvor.dev. No data is lost when it ends. macOS guests are licensed by Apple, not by Velora: [MACOS-LICENSING.md](MACOS-LICENSING.md). This website and documentation are Copyright 2027 Zyvor AI Labs, all rights reserved ([LICENSE](LICENSE)).
